@@ -109,7 +109,6 @@ Cada equipo puede:
 ## 👨‍💻 Autor
 
 Proyecto desarrollado por Franco Herrera como recurso práctico para SQL Server.
-Si este código te resultó útil y querés apoyar la creación de más recursos técnicos, podés invitarme un cafecito ☕
 
 ## 📜 Licencia / Uso
 
